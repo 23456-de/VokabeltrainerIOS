@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vokabeltrainer</title>
+  <script src="papaparse.min.js"></script>
+  <script src="script.js" defer></script>
+  <style>
+    body { font-family: sans-serif; padding: 20px; max-width: 500px; margin: auto; }
+    button, input { font-size: 1.2em; margin: 10px 0; width: 100%; padding: 10px; }
+    #frage, #feedback { font-size: 1.3em; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>📚 Vokabeltrainer</h1>
+
+  <button onclick="exportFortschritt()">Fortschritt exportieren</button>
+  <input type="file" id="importFile" accept=".json" />
+  <button onclick="importFortschritt()">Fortschritt importieren</button>
+
+  <div id="frage"></div>
+  <input type="text" id="antwort" />
+  <button onclick="prüfen()">Antwort prüfen</button>
+  <div id="feedback"></div>
+</body>
+</html>
